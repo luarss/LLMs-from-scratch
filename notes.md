@@ -16,7 +16,13 @@
 - why use attention? 
 > problem with modelling long sequences. a short history...
 1) RNN was the most popular encoder-decoder architecture.
-Limitation: encoder processes entire input into hidden state, very sequential and not parallelisable. and decoder cannot access all hidden states of anything earlier. only the very previous token.
+Limitation: encoder processes entire input into hidden state, very sequential and not parallelisable. and decoder cannot access all hidden states of anything earlier. only the very previous token. might lead to a loss in context.
+2) so we invented bahdanau attention mechanism, basically decoder can now access diff parts of the input sequence at each decoding step. 
+3) then realised RNN architectures are not required for building deep neural networks for natural language processing. 
 
-2) 
+- self-attention: mechanism to compute more efficient input representations by allowing each position to interact with and weight the importance of all other positions. 
+
+> Intuitively, we want to compute a context vector for each input element that combines info from all other input elements. 
+> attention score: use second input element as query , dot product onto all OTHERs.
+>
 
