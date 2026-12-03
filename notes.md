@@ -24,5 +24,11 @@ Limitation: encoder processes entire input into hidden state, very sequential an
 
 > Intuitively, we want to compute a context vector for each input element that combines info from all other input elements. 
 > attention score: use second input element as query , dot product onto all OTHERs.
->
+> attention weights: normalised attn scores (sanity: check sum to 1)
+> context vectors: weighted sum over inputs.
+
+- how is pytorch softmax optimised for performance? they used low-level cuda..
+
+- Formalising....
+> query (q), key (k) and value (v) for input elements (x)
 
